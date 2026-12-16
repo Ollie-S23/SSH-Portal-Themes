@@ -1,0 +1,52 @@
+/* Theme_Purple_basic.css: "Basic (Purple)". Same shapes and layout as the built-in Basic (Black) theme,
+   with its greys tinted purple. One theme = one file = one rule. Import it with Theme > Import... */
+:root[data-theme="purple-basic"] {
+  --theme-name: "Basic (Purple)";
+  color-scheme: dark;
+  --acc-rgb: 179, 136, 255;
+  --accent: #b388ff;
+  --bg: #1e1725;
+  --grid: transparent;
+  --grid-size: 40px;
+  --text: #e6e2eb;
+  --muted: #b7abc5;
+  --font: "Segoe UI", system-ui, sans-serif;
+  --radius: 2px;
+  --radius-lg: 0;
+  --panel: transparent;
+  --panel-border: #522f7b;
+  --panel-shadow: none;
+  --sidebar-bg: #251c2f;
+  --sidebar-border: #522f7b;
+  --bar-bg: #251c2f;
+  --bar-border: #522f7b;
+  --bar-shadow: none;
+  --fieldset-border: #522f7b;
+  --list-bg: #1b1521;
+  --list-border: #673a9a;
+  --input-bg: #2c2238;
+  --input-border: #673a9a;
+  --focus-border: #b388ff;
+  --focus-shadow: 0 0 0 1px #b388ff;
+  --option-bg: #2c2238;
+  --btn-bg: #392c48;
+  --btn-hover: #49385c;
+  --btn-text: #e6e2eb;
+  --btn-border: #673a9a;
+  --btn-hover-border: #b388ff;
+  --tab-text: #e6e2eb;
+  --tab-active-bg: #1e1725;
+  --tab-active-text: #fff;
+  --tab-active-border: #8655bf;
+  --tab-glow: none;
+  --h1-color: #e6e2eb;
+  --h1-size: 16px;
+  --h1-spacing: 0;
+  --h1-case: none;
+  --h1-glow: none;
+  --label-case: none;
+  --label-spacing: 0;
+  --label-size: 13px;
+  --danger: #ff7b7b;
+  --del: #ff7b7b;
+}

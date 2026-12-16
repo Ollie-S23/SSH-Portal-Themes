@@ -1,0 +1,52 @@
+/* Theme_Orange_basic.css: "Basic (Orange)". Same shapes and layout as the built-in Basic (Black) theme,
+   with its greys tinted orange. One theme = one file = one rule. Import it with Theme > Import... */
+:root[data-theme="orange-basic"] {
+  --theme-name: "Basic (Orange)";
+  color-scheme: dark;
+  --acc-rgb: 255, 140, 0;
+  --accent: #ff8c1a;
+  --bg: #251e17;
+  --grid: transparent;
+  --grid-size: 40px;
+  --text: #ebe6e2;
+  --muted: #c5b7ab;
+  --font: "Segoe UI", system-ui, sans-serif;
+  --radius: 2px;
+  --radius-lg: 0;
+  --panel: transparent;
+  --panel-border: #7b522f;
+  --panel-shadow: none;
+  --sidebar-bg: #2f251c;
+  --sidebar-border: #7b522f;
+  --bar-bg: #2f251c;
+  --bar-border: #7b522f;
+  --bar-shadow: none;
+  --fieldset-border: #7b522f;
+  --list-bg: #211b15;
+  --list-border: #9a673a;
+  --input-bg: #382c22;
+  --input-border: #9a673a;
+  --focus-border: #ff8c1a;
+  --focus-shadow: 0 0 0 1px #ff8c1a;
+  --option-bg: #382c22;
+  --btn-bg: #48392c;
+  --btn-hover: #5c4938;
+  --btn-text: #ebe6e2;
+  --btn-border: #9a673a;
+  --btn-hover-border: #ff8c1a;
+  --tab-text: #ebe6e2;
+  --tab-active-bg: #251e17;
+  --tab-active-text: #fff;
+  --tab-active-border: #bf8655;
+  --tab-glow: none;
+  --h1-color: #ebe6e2;
+  --h1-size: 16px;
+  --h1-spacing: 0;
+  --h1-case: none;
+  --h1-glow: none;
+  --label-case: none;
+  --label-spacing: 0;
+  --label-size: 13px;
+  --danger: #ff7b7b;
+  --del: #ff7b7b;
+}

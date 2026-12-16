@@ -1,0 +1,52 @@
+/* Theme_White-Futuristic.css: futuristic style (neon glow, grid, uppercase headings), same layout as the built-in
+   Blue, Green and Red themes. One theme = one file = one rule. Import it with Theme > Import... */
+:root[data-theme="white-futuristic"] {
+  --theme-name: "Futuristic (White)";
+  color-scheme: light;
+  --acc-rgb: 38, 50, 66;
+  --accent: rgb(var(--acc-rgb));
+  --bg: #f5f7fa;
+  --grid: rgba(var(--acc-rgb), 0.05);
+  --grid-size: 40px;
+  --text: #1b2430;
+  --muted: #4a5868;
+  --font: "Segoe UI", system-ui, sans-serif;
+  --radius: 6px;
+  --radius-lg: 12px;
+  --panel: rgba(var(--acc-rgb), 0.04);
+  --panel-border: var(--accent);
+  --panel-shadow: 0 4px 24px rgba(var(--acc-rgb), 0.15), inset 0 0 18px rgba(var(--acc-rgb), 0.05);
+  --sidebar-bg: rgba(255, 255, 255, 0.85);
+  --sidebar-border: rgba(var(--acc-rgb), 0.35);
+  --bar-bg: #ffffff;
+  --bar-border: var(--accent);
+  --bar-shadow: 0 2px 12px rgba(var(--acc-rgb), 0.18);
+  --fieldset-border: rgba(var(--acc-rgb), 0.3);
+  --list-bg: transparent;
+  --list-border: transparent;
+  --input-bg: rgba(255, 255, 255, 0.9);
+  --input-border: rgba(var(--acc-rgb), 0.4);
+  --focus-border: var(--accent);
+  --focus-shadow: 0 0 8px rgba(var(--acc-rgb), 0.35);
+  --option-bg: #ffffff;
+  --btn-bg: rgba(var(--acc-rgb), 0.06);
+  --btn-hover: rgba(var(--acc-rgb), 0.16);
+  --btn-text: var(--accent);
+  --btn-border: var(--accent);
+  --btn-hover-border: var(--accent);
+  --tab-text: #3a4757;
+  --tab-active-bg: rgba(var(--acc-rgb), 0.1);
+  --tab-active-text: var(--accent);
+  --tab-active-border: var(--accent);
+  --tab-glow: none;
+  --h1-color: var(--accent);
+  --h1-size: 18px;
+  --h1-spacing: 4px;
+  --h1-case: uppercase;
+  --h1-glow: none;
+  --label-case: uppercase;
+  --label-spacing: 1px;
+  --label-size: 12px;
+  --danger: #c00000;
+  --del: #c00000;
+}

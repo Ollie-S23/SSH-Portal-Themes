@@ -1,0 +1,52 @@
+/* Theme_Red_basic.css: "Basic (Red)". Same shapes and layout as the built-in Basic (Black) theme,
+   with its greys tinted red. One theme = one file = one rule. Import it with Theme > Import... */
+:root[data-theme="red-basic"] {
+  --theme-name: "Basic (Red)";
+  color-scheme: dark;
+  --acc-rgb: 255, 92, 92;
+  --accent: #ff5c5c;
+  --bg: #251717;
+  --grid: transparent;
+  --grid-size: 40px;
+  --text: #ebe2e2;
+  --muted: #c5abab;
+  --font: "Segoe UI", system-ui, sans-serif;
+  --radius: 2px;
+  --radius-lg: 0;
+  --panel: transparent;
+  --panel-border: #7b2f2f;
+  --panel-shadow: none;
+  --sidebar-bg: #2f1c1c;
+  --sidebar-border: #7b2f2f;
+  --bar-bg: #2f1c1c;
+  --bar-border: #7b2f2f;
+  --bar-shadow: none;
+  --fieldset-border: #7b2f2f;
+  --list-bg: #211515;
+  --list-border: #9a3a3a;
+  --input-bg: #382222;
+  --input-border: #9a3a3a;
+  --focus-border: #ff5c5c;
+  --focus-shadow: 0 0 0 1px #ff5c5c;
+  --option-bg: #382222;
+  --btn-bg: #482c2c;
+  --btn-hover: #5c3838;
+  --btn-text: #ebe2e2;
+  --btn-border: #9a3a3a;
+  --btn-hover-border: #ff5c5c;
+  --tab-text: #ebe2e2;
+  --tab-active-bg: #251717;
+  --tab-active-text: #fff;
+  --tab-active-border: #bf5555;
+  --tab-glow: none;
+  --h1-color: #ebe2e2;
+  --h1-size: 16px;
+  --h1-spacing: 0;
+  --h1-case: none;
+  --h1-glow: none;
+  --label-case: none;
+  --label-spacing: 0;
+  --label-size: 13px;
+  --danger: #ffd166;
+  --del: #ffb3b3;
+}

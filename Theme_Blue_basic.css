@@ -1,0 +1,52 @@
+/* Theme_Blue_basic.css: "Basic (Blue)". Same shapes and layout as the built-in Basic (Black) theme,
+   with its greys tinted blue. One theme = one file = one rule. Import it with Theme > Import... */
+:root[data-theme="blue-basic"] {
+  --theme-name: "Basic (Blue)";
+  color-scheme: dark;
+  --acc-rgb: 42, 212, 240;
+  --accent: #2ad4f0;
+  --bg: #172225;
+  --grid: transparent;
+  --grid-size: 40px;
+  --text: #e2e8eb;
+  --muted: #abbec5;
+  --font: "Segoe UI", system-ui, sans-serif;
+  --radius: 2px;
+  --radius-lg: 0;
+  --panel: transparent;
+  --panel-border: #2f687b;
+  --panel-shadow: none;
+  --sidebar-bg: #1c2a2f;
+  --sidebar-border: #2f687b;
+  --bar-bg: #1c2a2f;
+  --bar-border: #2f687b;
+  --bar-shadow: none;
+  --fieldset-border: #2f687b;
+  --list-bg: #151e21;
+  --list-border: #3a829a;
+  --input-bg: #223238;
+  --input-border: #3a829a;
+  --focus-border: #2ad4f0;
+  --focus-shadow: 0 0 0 1px #2ad4f0;
+  --option-bg: #223238;
+  --btn-bg: #2c4148;
+  --btn-hover: #38535c;
+  --btn-text: #e2e8eb;
+  --btn-border: #3a829a;
+  --btn-hover-border: #2ad4f0;
+  --tab-text: #e2e8eb;
+  --tab-active-bg: #172225;
+  --tab-active-text: #fff;
+  --tab-active-border: #55a4bf;
+  --tab-glow: none;
+  --h1-color: #e2e8eb;
+  --h1-size: 16px;
+  --h1-spacing: 0;
+  --h1-case: none;
+  --h1-glow: none;
+  --label-case: none;
+  --label-spacing: 0;
+  --label-size: 13px;
+  --danger: #ff7b7b;
+  --del: #ff7b7b;
+}
