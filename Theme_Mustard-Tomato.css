@@ -1,0 +1,52 @@
+/* Theme_Mustard-Tomato.css: a fun mustard (yellow) and tomato sauce (red) theme on a dark ketchup-brown base.
+   One theme = one file = one rule. Import it with Theme > Import... */
+:root[data-theme="mustard-tomato"] {
+  --theme-name: "Mustard & Tomato Sauce";
+  color-scheme: dark;
+  --acc-rgb: 255, 200, 20;
+  --accent: rgb(var(--acc-rgb));
+  --bg: #2a0d0a;
+  --grid: rgba(255, 200, 20, 0.05);
+  --grid-size: 28px;
+  --text: #fff1c2;
+  --muted: #ffb199;
+  --font: "Segoe UI", system-ui, sans-serif;
+  --radius: 10px;
+  --radius-lg: 18px;
+  --panel: rgba(226, 52, 36, 0.14);
+  --panel-border: #e23424;
+  --panel-shadow: 0 0 0 2px rgba(255, 200, 20, 0.35), 0 6px 0 rgba(120, 20, 10, 0.9);
+  --sidebar-bg: rgba(60, 14, 10, 0.92);
+  --sidebar-border: #e23424;
+  --bar-bg: #4a120d;
+  --bar-border: #ffc814;
+  --bar-shadow: 0 3px 0 #e23424;
+  --fieldset-border: rgba(255, 200, 20, 0.45);
+  --list-bg: transparent;
+  --list-border: transparent;
+  --input-bg: rgba(255, 241, 194, 0.08);
+  --input-border: rgba(255, 200, 20, 0.55);
+  --focus-border: #ffc814;
+  --focus-shadow: 0 0 0 3px rgba(226, 52, 36, 0.65);
+  --option-bg: #4a120d;
+  --btn-bg: #c92a1a;
+  --btn-hover: #e23424;
+  --btn-text: #fff1c2;
+  --btn-border: #ffc814;
+  --btn-hover-border: #fff1c2;
+  --tab-text: #ffd98a;
+  --tab-active-bg: #ffc814;
+  --tab-active-text: #3a0d08;
+  --tab-active-border: #e23424;
+  --tab-glow: 0 0 10px rgba(255, 200, 20, 0.8);
+  --h1-color: #ffc814;
+  --h1-size: 20px;
+  --h1-spacing: 2px;
+  --h1-case: uppercase;
+  --h1-glow: 3px 3px 0 #e23424;
+  --label-case: none;
+  --label-spacing: 0.5px;
+  --label-size: 13px;
+  --danger: #ff9a6b;
+  --del: #ffd0a8;
+}
