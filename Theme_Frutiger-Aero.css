@@ -1,0 +1,52 @@
+/* Theme_Frutiger-Aero.css: "Frutiger Aero" - bright sky blue and fresh grass green, glossy glass panels,
+   big round corners and soft water-blue glows. One theme = one file = one rule. Import it with Theme > Import... */
+:root[data-theme="frutiger-aero"] {
+  --theme-name: "Frutiger Aero";
+  color-scheme: light;
+  --acc-rgb: 24, 122, 42;
+  --accent: rgb(var(--acc-rgb));
+  --bg: #d9f1ff;
+  --grid: rgba(255, 255, 255, 0.35);
+  --grid-size: 36px;
+  --text: #06314d;
+  --muted: #2d6385;
+  --font: "Segoe UI", system-ui, sans-serif;
+  --radius: 14px;
+  --radius-lg: 28px;
+  --panel: rgba(255, 255, 255, 0.6);
+  --panel-border: rgba(255, 255, 255, 0.95);
+  --panel-shadow: 0 10px 28px rgba(20, 110, 190, 0.3), inset 0 2px 0 rgba(255, 255, 255, 0.95), inset 0 -12px 24px rgba(90, 200, 255, 0.25);
+  --sidebar-bg: rgba(255, 255, 255, 0.5);
+  --sidebar-border: rgba(255, 255, 255, 0.95);
+  --bar-bg: #bfe7ff;
+  --bar-border: #ffffff;
+  --bar-shadow: 0 4px 14px rgba(20, 110, 190, 0.35), inset 0 2px 0 rgba(255, 255, 255, 0.9);
+  --fieldset-border: rgba(24, 122, 42, 0.4);
+  --list-bg: transparent;
+  --list-border: transparent;
+  --input-bg: rgba(255, 255, 255, 0.85);
+  --input-border: rgba(30, 140, 220, 0.6);
+  --focus-border: #1e8cdc;
+  --focus-shadow: 0 0 0 3px rgba(60, 190, 255, 0.5), 0 0 16px rgba(60, 190, 255, 0.6);
+  --option-bg: #eaf8ff;
+  --btn-bg: #5fd36a;
+  --btn-hover: #86e68e;
+  --btn-text: #05300e;
+  --btn-border: #ffffff;
+  --btn-hover-border: #1e8cdc;
+  --tab-text: #1f5b80;
+  --tab-active-bg: #8fd8ff;
+  --tab-active-text: #052b45;
+  --tab-active-border: #ffffff;
+  --tab-glow: 0 0 12px rgba(60, 190, 255, 0.9);
+  --h1-color: var(--accent);
+  --h1-size: 20px;
+  --h1-spacing: 1px;
+  --h1-case: none;
+  --h1-glow: 0 2px 0 rgba(255, 255, 255, 0.95);
+  --label-case: none;
+  --label-spacing: 0.3px;
+  --label-size: 13px;
+  --danger: #b3261e;
+  --del: #a03030;
+}
